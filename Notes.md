@@ -38,7 +38,7 @@
 ## Let us see how to start Kafka server.
 
 #### Using below command let us see, if we could start Kafka server:
-    ** bin/kafka-server-start.sh config/server.properties **
+    __ bin/kafka-server-start.sh config/server.properties __
 
 But it failed because:
 
